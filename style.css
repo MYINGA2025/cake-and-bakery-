@@ -1,0 +1,313 @@
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #e57c23;
+    --text-color: #333;
+    --bg-color: #fff;
+    --box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1);
+}
+
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    border: none;
+    transition: all .2s linear;
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg-color);
+}
+
+/* Header Section Styling */
+header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    background: var(--bg-color);
+    padding: 2rem 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: var(--box-shadow);
+}
+
+header .logo img {
+    height: 6rem;
+}
+
+header .navbar a {
+    font-size: 2rem;
+    padding: 0 1.5rem;
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+header .navbar a:hover {
+    color: var(--primary-color);
+}
+
+/* Icons Section Styling */
+header .icons div {
+    font-size: 2.5rem;
+    color: var(--text-color);
+    cursor: pointer;
+    margin-left: 2rem;
+    display: inline-block;
+}
+
+header .icons div:hover {
+    color: var(--primary-color);
+}
+
+#menu-btn {
+    display: none;
+}
+.home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url(images/home-img.jpg) no-repeat; /* Hakikisha una picha ya nyuma kwenye folda la images */
+    background-size: cover;
+    background-position: center;
+}
+
+.home .content {
+    max-width: 60rem;
+    padding-left: 9%;
+}
+
+.home .content h3 {
+    font-size: 6rem;
+    text-transform: uppercase;
+    color: var(--text-color);
+}
+
+.home .content p {
+    font-size: 1.6rem;
+    color: #666;
+    padding: 1rem 0;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: .9rem 3rem;
+    font-size: 1.7rem;
+    color: #fff;
+    background: var(--primary-color);
+    cursor: pointer;
+}
+
+.btn:hover {
+    letter-spacing: .2rem;
+}
+.heading {
+    text-align: center;
+    color: var(--text-color);
+    text-transform: uppercase;
+    padding-bottom: 3.5rem;
+    font-size: 4rem;
+}
+
+.heading span {
+    color: var(--primary-color);
+}
+
+.products .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5rem;
+}
+
+.products .box-container .box {
+    text-align: center;
+    border: var(--border);
+    padding: 2rem;
+}
+
+.products .box-container .box .icons a {
+    height: 5rem;
+    width: 5rem;
+    line-height: 5rem;
+    font-size: 2rem;
+    border: var(--border);
+    margin: .5rem;
+}
+
+.products .box-container .box .image img {
+    height: 20rem;
+    margin: 1rem 0;
+}
+
+.products .box-container .box .content h3 {
+    font-size: 2rem;
+    color: var(--text-color);
+}
+
+.products .box-container .box .content .price {
+    font-size: 2.5rem;
+    color: var(--text-color);
+    padding: 1rem 0;
+}
+
+.products .box-container .box .content .price span {
+    font-size: 1.5rem;
+    text-decoration: line-through;
+    color: #999;
+}
+.about .row {
+    display: flex;
+    align-items: center;
+    background: #f7f7f7;
+    flex-wrap: wrap;
+}
+
+.about .row .image {
+    flex: 1 1 45rem;
+}
+
+.about .row .image img {
+    width: 100%;
+}
+
+.about .row .content {
+    flex: 1 1 45rem;
+    padding: 2rem;
+}
+
+.about .row .content h3 {
+    font-size: 3rem;
+    color: var(--text-color);
+}
+
+.about .row .content p {
+    font-size: 1.6rem;
+    color: #666;
+    padding: 1rem 0;
+    line-height: 1.8;
+}
+/* Contact Styling */
+.contact form {
+    background: #fff;
+    border: var(--border);
+    text-align: center;
+    padding: 3rem;
+    margin: 0 auto;
+    max-width: 50rem;
+}
+
+.contact form h3 {
+    font-size: 2.5rem;
+    color: var(--text-color);
+    padding-bottom: 1rem;
+}
+
+.contact form .inputBox {
+    margin: .7rem 0;
+    border: var(--border);
+    padding: 1rem;
+}
+
+.contact form .inputBox input {
+    width: 100%;
+    background: none;
+    font-size: 1.6rem;
+    color: var(--text-color);
+    text-transform: none;
+}
+
+/* Footer Styling */
+.footer {
+    background: var(--text-color);
+    text-align: center;
+    padding: 2.5rem 0;
+}
+
+.footer .credit {
+    font-size: 2rem;
+    color: #fff;
+    font-weight: 500;
+}
+
+.footer .credit span {
+    color: var(--primary-color);
+}
+/* Styling ya jumla kwa sehemu hizi tatu */
+.cheesecakes, .arrivals, .review {
+    padding: 5rem 9%;
+}
+
+.cheesecakes .box-container, 
+.arrivals .box-container, 
+.review .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5rem;
+}
+
+.cheesecakes .box-container .box, 
+.arrivals .box-container .box, 
+.review .box-container .box {
+    border: var(--border);
+    padding: 2rem;
+    text-align: center;
+    background: #fff;
+}
+
+/* Specific styling kwa Reviews */
+.review .box-container .box {
+    border: var(--border);
+    padding: 2rem;
+}
+
+.review .box-container .box p {
+    font-size: 1.5rem;
+    color: #666;
+    padding: 1rem 0;
+}
+
+.review .box-container .box h3 {
+    font-size: 2rem;
+    color: var(--primary-color);
+}
+.cakes .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5rem;
+    padding: 2rem 9%;
+}
+
+.cakes .box-container .box {
+    text-align: center;
+    border: var(--border);
+    padding: 2rem;
+    background: #fff;
+}
+
+.cakes .box-container .box img {
+    height: 25rem;
+    margin-bottom: 1rem;
+}
+
+.cakes .box-container .box h3 {
+    font-size: 2.2rem;
+    color: var(--text-color);
+}
+
+.cakes .box-container .box p {
+    font-size: 1.5rem;
+    color: #666;
+    padding: 1rem 0;
+}
